@@ -9,5 +9,13 @@ wheels/
 # Virtual environments
 .venv
 
-profiles.yml
-*.yml
+# Sensitive file
+aws_dbt_snowflake_project/profiles.yml
+
+# Logs
+logs/
+*.log
+
+# dbt artifacts
+target/
+dbt_packages/
