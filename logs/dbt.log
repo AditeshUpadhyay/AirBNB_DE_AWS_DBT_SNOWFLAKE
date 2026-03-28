@@ -1,0 +1,222 @@
+[0m18:32:51.546762 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018646709D00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186430B1790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001864622C830>]}
+
+
+============================== 18:32:51.558397 | 222e8e67-5533-4d06-b4f5-4e2a849ed290 ==============================
+[0m18:32:51.558397 [info ] [MainThread]: Running with dbt=1.11.6
+[0m18:32:51.559403 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:32:51.685488 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\adite\.dbt
+[0m18:34:53.051241 [debug] [MainThread]: Starter project path: C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\.venv\Lib\site-packages\dbt\include\starter_project
+[0m18:34:53.078253 [info ] [MainThread]: 
+Your new dbt project "aws_dbt_snowflake_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:34:53.079405 [info ] [MainThread]: Setting up your profile.
+[0m18:35:30.177574 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:35:30.177574 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:35:30.177574 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:44:15.266043 [info ] [MainThread]: Profile aws_dbt_snowflake_project written to C:\Users\adite\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:44:15.291134 [debug] [MainThread]: Command `dbt init` succeeded at 18:44:15.289630 after 684.19 seconds
+[0m18:44:15.296118 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018648CE7830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018649051040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018646A2FF80>]}
+[0m18:44:15.299174 [debug] [MainThread]: Flushing usage events
+[0m18:44:17.893927 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:10:43.197151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5ECC14620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EF155430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EE1FE600>]}
+
+
+============================== 20:10:43.209146 | 1ec322e1-e874-4799-a7e4-0041cf344463 ==============================
+[0m20:10:43.209146 [info ] [MainThread]: Running with dbt=1.11.6
+[0m20:10:43.210157 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:10:43.211168 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:10:43.212429 [debug] [MainThread]: Command `dbt run` failed at 20:10:43.212429 after 0.47 seconds
+[0m20:10:43.213606 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EF155430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5ECC14620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5ECC15D30>]}
+[0m20:10:43.214618 [debug] [MainThread]: Flushing usage events
+[0m20:10:46.098362 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:13:25.018124 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED7213BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED3B512E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED7211E50>]}
+
+
+============================== 20:13:25.023123 | b03acfc9-57e5-4f7e-b217-65874253d64e ==============================
+[0m20:13:25.023123 [info ] [MainThread]: Running with dbt=1.11.6
+[0m20:13:25.028611 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --select models/demo', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:13:25.030503 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:13:25.030503 [debug] [MainThread]: Command `dbt run` failed at 20:13:25.030503 after 0.30 seconds
+[0m20:13:25.032539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED7020F80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED7843E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022ED3B512E0>]}
+[0m20:13:25.032539 [debug] [MainThread]: Flushing usage events
+[0m20:13:27.859711 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:36:12.340902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210802F8C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021080321580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210832D9FA0>]}
+
+
+============================== 13:36:12.353666 | ea3e5952-e06b-42e1-b155-2af258255ae6 ==============================
+[0m13:36:12.353666 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:36:12.354667 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run --select models/demo/', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:36:12.356084 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:36:12.356601 [debug] [MainThread]: Command `dbt run` failed at 13:36:12.356601 after 0.50 seconds
+[0m13:36:12.357897 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210832D9370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210832D9FA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021083E74F50>]}
+[0m13:36:12.357897 [debug] [MainThread]: Flushing usage events
+[0m13:36:14.192401 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:37:25.673822 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B481D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B0159A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B07C740>]}
+
+
+============================== 13:37:25.682285 | a46d4e98-05b4-4474-9f5e-31991c0da212 ==============================
+[0m13:37:25.682285 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:37:25.683314 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt ls', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:37:25.684344 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:37:25.685359 [debug] [MainThread]: Command `dbt ls` failed at 13:37:25.685359 after 0.22 seconds
+[0m13:37:25.686372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318ACFF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318BA82E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002318B8D9130>]}
+[0m13:37:25.687819 [debug] [MainThread]: Flushing usage events
+[0m13:37:27.602919 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:37:37.667088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E33F3CE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E30CAC30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E30CB680>]}
+
+
+============================== 13:37:37.676698 | a9e3598e-c171-4cbe-849e-8c9e11b404ba ==============================
+[0m13:37:37.676698 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:37:37.678042 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'invocation_command': 'dbt ls', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:37:37.679055 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:37:37.680067 [debug] [MainThread]: Command `dbt ls` failed at 13:37:37.680067 after 0.24 seconds
+[0m13:37:37.681069 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E3A233B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E30CAC30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270E30CB680>]}
+[0m13:37:37.682068 [debug] [MainThread]: Flushing usage events
+[0m13:37:39.453096 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:41:48.904339 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002453040CFB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024530B69580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024533487500>]}
+
+
+============================== 13:41:48.915503 | f5e4faba-c95a-4cef-be19-a6fec08a8ff8 ==============================
+[0m13:41:48.915503 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:41:48.917000 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:41:48.975005 [info ] [MainThread]: dbt version: 1.11.6
+[0m13:41:48.976295 [info ] [MainThread]: python version: 3.12.6
+[0m13:41:48.977877 [info ] [MainThread]: python path: C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\.venv\Scripts\python.exe
+[0m13:41:48.978609 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:41:49.451788 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m13:41:49.452820 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m13:41:49.452820 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m13:41:49.571350 [info ] [MainThread]: Using profiles dir at C:\Users\adite\.dbt
+[0m13:41:49.571857 [info ] [MainThread]: Using profiles.yml file at C:\Users\adite\.dbt\profiles.yml
+[0m13:41:49.573939 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+[0m13:41:49.576004 [info ] [MainThread]: adapter type: snowflake
+[0m13:41:49.577037 [info ] [MainThread]: adapter version: 1.11.2
+[0m13:41:49.578038 [info ] [MainThread]: Configuration:
+[0m13:41:49.578545 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:41:49.579573 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:41:49.580832 [info ] [MainThread]: Required dependencies:
+[0m13:41:49.582340 [debug] [MainThread]: Executing "git --help"
+[0m13:41:49.690224 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:41:49.691404 [debug] [MainThread]: STDERR: "b''"
+[0m13:41:49.692465 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:41:49.692972 [info ] [MainThread]: Connection:
+[0m13:41:49.694009 [info ] [MainThread]:   account: KMMTLVK-SX37327
+[0m13:41:49.695513 [info ] [MainThread]:   user: ADITESH
+[0m13:41:49.695513 [info ] [MainThread]:   database: AIRBNB
+[0m13:41:49.696866 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m13:41:49.696866 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m13:41:49.698060 [info ] [MainThread]:   schema: dbt_schema
+[0m13:41:49.699066 [info ] [MainThread]:   authenticator: None
+[0m13:41:49.700096 [info ] [MainThread]:   oauth_client_id: None
+[0m13:41:49.701197 [info ] [MainThread]:   query_tag: None
+[0m13:41:49.701197 [info ] [MainThread]:   client_session_keep_alive: False
+[0m13:41:49.702389 [info ] [MainThread]:   host: None
+[0m13:41:49.703400 [info ] [MainThread]:   port: None
+[0m13:41:49.704421 [info ] [MainThread]:   proxy_host: None
+[0m13:41:49.704421 [info ] [MainThread]:   proxy_port: None
+[0m13:41:49.706984 [info ] [MainThread]:   protocol: None
+[0m13:41:49.709458 [info ] [MainThread]:   connect_retries: 1
+[0m13:41:49.709458 [info ] [MainThread]:   connect_timeout: None
+[0m13:41:49.710911 [info ] [MainThread]:   retry_on_database_errors: False
+[0m13:41:49.711928 [info ] [MainThread]:   retry_all: False
+[0m13:41:49.713106 [info ] [MainThread]:   insecure_mode: False
+[0m13:41:49.713106 [info ] [MainThread]:   reuse_connections: True
+[0m13:41:49.714591 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m13:41:49.715626 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m13:41:49.717668 [info ] [MainThread]: Registered adapter: snowflake=1.11.2
+[0m13:41:50.949838 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m13:41:51.066789 [debug] [MainThread]: Using snowflake connection "debug"
+[0m13:41:51.067822 [debug] [MainThread]: On debug: select 1 as id
+[0m13:41:51.067822 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:41:52.581583 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.514 seconds
+[0m13:41:52.584562 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:41:52.586069 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:41:52.587398 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml> not found
+
+[0m13:41:52.589499 [debug] [MainThread]: Command `dbt debug` failed at 13:41:52.589499 after 3.92 seconds
+[0m13:41:52.590019 [debug] [MainThread]: Connection 'debug' was left open.
+[0m13:41:52.590019 [debug] [MainThread]: On debug: Close
+[0m13:41:52.979740 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002453591D010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000245337FE9C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000245337D7950>]}
+[0m13:41:52.980749 [debug] [MainThread]: Flushing usage events
+[0m13:41:55.020024 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:38:13.515496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C19693FF20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C199D71070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C19921DB80>]}
+
+
+============================== 12:38:13.526498 | bcf373fe-363a-4556-8332-0c54cac7459f ==============================
+[0m12:38:13.526498 [info ] [MainThread]: Running with dbt=1.11.6
+[0m12:38:13.528499 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:38:13.529499 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:38:13.530499 [debug] [MainThread]: Command `dbt run` failed at 12:38:13.530499 after 0.38 seconds
+[0m12:38:13.531500 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C19A408140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C199C65F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C199C65D60>]}
+[0m12:38:13.531500 [debug] [MainThread]: Flushing usage events
+[0m12:38:15.376154 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:01:48.343433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250B6033D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250B9F11CA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250B9F13A70>]}
+
+
+============================== 13:01:48.354698 | ddbc6fe2-715d-4556-8355-1cab1cbc344c ==============================
+[0m13:01:48.354698 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:01:48.355556 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt snapshot', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:01:48.356912 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:01:48.358170 [debug] [MainThread]: Command `dbt snapshot` failed at 13:01:48.358170 after 0.33 seconds
+[0m13:01:48.359170 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250B9FCE930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250B6033D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250BA36F7A0>]}
+[0m13:01:48.359170 [debug] [MainThread]: Flushing usage events
+[0m13:01:50.281931 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:02:08.144113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002593317AA20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002593376F470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002593376C4A0>]}
+
+
+============================== 13:02:08.152458 | 8c5e2890-2fa0-4905-9f39-a560d6b4d9f3 ==============================
+[0m13:02:08.152458 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:02:08.154733 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\adite\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt snapshot', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:02:08.155821 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\adite\OneDrive\Desktop\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:02:08.158014 [debug] [MainThread]: Command `dbt snapshot` failed at 13:02:08.156834 after 0.22 seconds
+[0m13:02:08.159042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025933DC4AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259301C1220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025933BB3B00>]}
+[0m13:02:08.159042 [debug] [MainThread]: Flushing usage events
+[0m13:02:09.928666 [debug] [MainThread]: An error was encountered while trying to flush usage events

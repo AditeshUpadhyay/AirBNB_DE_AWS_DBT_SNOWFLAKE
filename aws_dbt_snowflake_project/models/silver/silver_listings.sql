@@ -1,0 +1,22 @@
+{{
+  config(
+    materialized = 'incremental',
+    unique_key='LISTING_ID'
+    )
+}}
+
+SELECT 
+LISTING_ID,
+HOST_ID,
+PROPERTY_TYPE,
+ROOM_TYPE,
+BEDROOMS,
+BATHROOMS,
+CITY,
+COUNTRY,
+ACCOMMODATES,
+PRICE_PER_NIGHT,
+{{tag('cast(price_per_night as int)')}} AS PRICE_PER_NIGHT_TAG,
+CREATED_AT
+FROM
+{{ref('bronze_listings')}}
